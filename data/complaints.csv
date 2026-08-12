@@ -1,0 +1,101 @@
+Complaint_ID,Student_ID,Student_Name,Asset_ID,Complaint_Type,Description,Complaint_Date,Status
+CMP001,STU001,Deepak Sharma,AST099,Hardware,Desktop not working,2025-12-29,Open
+CMP002,STU002,Sneha Yadav,AST085,Electrical,Power socket issue,2025-10-03,In Progress
+CMP003,STU003,Pavan Prasad,AST080,Software,Software installation issue,2025-07-23,Resolved
+CMP004,STU004,Keerthi Rao,AST037,Software,Software installation issue,2025-07-21,Open
+CMP005,STU005,Karthik Babu,AST016,Network,Internet connectivity issue,2025-06-26,In Progress
+CMP006,STU006,Karthik Chowdary,AST064,Electrical,Power socket issue,2025-08-03,Resolved
+CMP007,STU007,Karthik Naidu,AST070,Hardware,Desktop not working,2025-09-26,Open
+CMP008,STU008,Varun Prasad,AST068,Hardware,Desktop not working,2025-08-02,Open
+CMP009,STU009,Lavanya Mohan,AST076,Software,Software installation issue,2025-11-25,In Progress
+CMP010,STU010,Charan Sharma,AST002,Network,Internet connectivity issue,2025-06-03,Open
+CMP011,STU011,Karthik Singh,AST022,Hardware,Desktop not working,2025-10-25,Open
+CMP012,STU012,Anil Patel,AST085,Hardware,Desktop not working,2025-08-27,In Progress
+CMP013,STU013,Mahesh Verma,AST048,Software,Software installation issue,2025-09-03,Resolved
+CMP014,STU014,Priya Gupta,AST036,Electrical,Power socket issue,2025-02-21,In Progress
+CMP015,STU015,Lavanya Sharma,AST070,Network,Internet connectivity issue,2025-01-29,In Progress
+CMP016,STU016,Pavan Sharma,AST042,Software,Software installation issue,2025-08-16,Resolved
+CMP017,STU017,Abhishek Yadav,AST011,Hardware,Desktop not working,2025-10-12,Resolved
+CMP018,STU018,Sunil Patel,AST033,Network,Internet connectivity issue,2025-11-24,In Progress
+CMP019,STU019,Mahesh Patel,AST060,Software,Software installation issue,2025-10-21,Open
+CMP020,STU020,Varun Gupta,AST048,Hardware,Desktop not working,2025-12-19,Resolved
+CMP021,STU021,Ajay Babu,AST082,Network,Internet connectivity issue,2025-02-19,In Progress
+CMP022,STU022,Bhavya Naidu,AST088,Network,Internet connectivity issue,2025-05-28,Closed
+CMP023,STU023,Teja Rao,AST037,Printer,Printer not printing,2025-09-22,Closed
+CMP024,STU024,Rahul Babu,AST033,Electrical,Power socket issue,2025-06-04,Open
+CMP025,STU025,Harsha Verma,AST090,Software,Software installation issue,2025-01-05,Closed
+CMP026,STU026,Srikanth Reddy,AST028,Projector,Projector display issue,2025-03-05,Open
+CMP027,STU027,Divya Mohan,AST095,Network,Internet connectivity issue,2025-10-12,Open
+CMP028,STU028,Ajay Das,AST092,Projector,Projector display issue,2025-01-23,Closed
+CMP029,STU029,Divya Yadav,AST013,Printer,Printer not printing,2025-12-06,Open
+CMP030,STU030,Anusha Mohan,AST094,Electrical,Power socket issue,2025-11-23,Resolved
+CMP031,STU031,Rohit Patel,AST093,Projector,Projector display issue,2025-02-26,Resolved
+CMP032,STU032,Nikhil Singh,AST090,Electrical,Power socket issue,2025-12-01,Open
+CMP033,STU033,Krishna Naidu,AST074,Hardware,Desktop not working,2025-01-30,Closed
+CMP034,STU034,Anil Gupta,AST017,Hardware,Desktop not working,2025-03-04,Closed
+CMP035,STU035,Bhavya Singh,AST070,Network,Internet connectivity issue,2025-06-02,In Progress
+CMP036,STU036,Teja Babu,AST033,Printer,Printer not printing,2025-06-12,Resolved
+CMP037,STU037,Praveen Chowdary,AST055,Electrical,Power socket issue,2025-10-15,Open
+CMP038,STU038,Harsha Prasad,AST065,Projector,Projector display issue,2025-03-05,Resolved
+CMP039,STU039,Pavan Naidu,AST050,Projector,Projector display issue,2025-06-01,In Progress
+CMP040,STU040,Karthik Mohan,AST081,Projector,Projector display issue,2025-02-12,Closed
+CMP041,STU041,Abhishek Babu,AST015,Electrical,Power socket issue,2025-06-03,Closed
+CMP042,STU042,Praveen Prasad,AST067,Projector,Projector display issue,2025-06-16,Resolved
+CMP043,STU043,Rohit Chowdary,AST011,Projector,Projector display issue,2025-07-31,In Progress
+CMP044,STU044,Srikanth Yadav,AST074,Printer,Printer not printing,2025-01-21,Open
+CMP045,STU045,Srikanth Chowdary,AST076,Hardware,Desktop not working,2025-08-31,Resolved
+CMP046,STU046,Madhavi Patel,AST090,Network,Internet connectivity issue,2025-04-05,Resolved
+CMP047,STU047,Lokesh Babu,AST056,Hardware,Desktop not working,2025-12-16,Closed
+CMP048,STU048,Harsha Das,AST049,Software,Software installation issue,2025-08-29,Closed
+CMP049,STU049,Naveen Prasad,AST078,Printer,Printer not printing,2025-12-07,In Progress
+CMP050,STU050,Venkat Reddy,AST098,Electrical,Power socket issue,2025-03-28,Open
+CMP051,STU051,Keerthi Chowdary,AST010,Software,Software installation issue,2025-10-11,Closed
+CMP052,STU052,Sunil Sharma,AST025,Printer,Printer not printing,2025-04-02,In Progress
+CMP053,STU053,Harsha Prasad,AST078,Network,Internet connectivity issue,2025-01-24,Open
+CMP054,STU054,Lavanya Gupta,AST099,Printer,Printer not printing,2025-10-08,Closed
+CMP055,STU055,Charan Naidu,AST026,Projector,Projector display issue,2025-06-04,Closed
+CMP056,STU056,Anusha Prasad,AST061,Software,Software installation issue,2025-01-11,In Progress
+CMP057,STU057,Ajay Verma,AST073,Projector,Projector display issue,2025-06-04,Closed
+CMP058,STU058,Naveen Mohan,AST058,Hardware,Desktop not working,2025-07-05,In Progress
+CMP059,STU059,Mahesh Prasad,AST090,Network,Internet connectivity issue,2025-02-13,Resolved
+CMP060,STU060,Manoj Verma,AST036,Software,Software installation issue,2025-03-27,Open
+CMP061,STU061,Harsha Kumar,AST031,Printer,Printer not printing,2025-07-21,In Progress
+CMP062,STU062,Deepak Prasad,AST007,Software,Software installation issue,2025-09-29,Closed
+CMP063,STU063,Naveen Sharma,AST070,Hardware,Desktop not working,2025-11-02,Resolved
+CMP064,STU064,Varun Sharma,AST014,Projector,Projector display issue,2025-10-06,Closed
+CMP065,STU065,Bhavya Kumar,AST032,Projector,Projector display issue,2025-01-25,Open
+CMP066,STU066,Harsha Chowdary,AST074,Projector,Projector display issue,2025-05-23,Open
+CMP067,STU067,Swathi Yadav,AST013,Electrical,Power socket issue,2025-12-30,In Progress
+CMP068,STU068,Lavanya Rao,AST038,Projector,Projector display issue,2025-10-03,In Progress
+CMP069,STU069,Anusha Das,AST040,Network,Internet connectivity issue,2025-07-16,Resolved
+CMP070,STU070,Mahesh Mohan,AST066,Network,Internet connectivity issue,2025-09-28,Resolved
+CMP071,STU071,Swathi Prasad,AST050,Projector,Projector display issue,2025-05-27,Resolved
+CMP072,STU072,Swathi Verma,AST056,Printer,Printer not printing,2025-06-18,Resolved
+CMP073,STU073,Nikhil Singh,AST082,Projector,Projector display issue,2025-05-21,Open
+CMP074,STU074,Karthik Sharma,AST064,Electrical,Power socket issue,2025-01-22,Open
+CMP075,STU075,Srikanth Babu,AST055,Network,Internet connectivity issue,2025-10-02,Open
+CMP076,STU076,Naresh Chowdary,AST081,Network,Internet connectivity issue,2025-11-18,In Progress
+CMP077,STU077,Kiran Rao,AST066,Software,Software installation issue,2025-12-29,Resolved
+CMP078,STU078,Nikhil Naidu,AST097,Projector,Projector display issue,2025-07-24,Closed
+CMP079,STU079,Nikhil Patel,AST043,Network,Internet connectivity issue,2025-01-28,In Progress
+CMP080,STU080,Karthik Babu,AST085,Electrical,Power socket issue,2025-03-05,Open
+CMP081,STU081,Karthik Prasad,AST054,Network,Internet connectivity issue,2025-05-19,Closed
+CMP082,STU082,Vijay Sharma,AST082,Hardware,Desktop not working,2025-06-05,In Progress
+CMP083,STU083,Naresh Mohan,AST014,Hardware,Desktop not working,2025-05-09,Closed
+CMP084,STU084,Kiran Das,AST040,Software,Software installation issue,2025-05-22,In Progress
+CMP085,STU085,Priya Yadav,AST015,Printer,Printer not printing,2025-10-05,Closed
+CMP086,STU086,Karthik Naidu,AST045,Hardware,Desktop not working,2025-12-30,Resolved
+CMP087,STU087,Rohit Kumar,AST025,Hardware,Desktop not working,2025-06-05,Resolved
+CMP088,STU088,Abhishek Kumar,AST006,Network,Internet connectivity issue,2025-11-07,In Progress
+CMP089,STU089,Nikhil Reddy,AST041,Network,Internet connectivity issue,2025-10-18,Open
+CMP090,STU090,Kiran Verma,AST017,Hardware,Desktop not working,2025-01-13,Closed
+CMP091,STU091,Lavanya Rao,AST078,Hardware,Desktop not working,2025-09-21,Open
+CMP092,STU092,Mahesh Kumar,AST085,Projector,Projector display issue,2025-10-14,In Progress
+CMP093,STU093,Mahesh Babu,AST076,Network,Internet connectivity issue,2025-09-14,Open
+CMP094,STU094,Varun Naidu,AST032,Software,Software installation issue,2025-08-18,In Progress
+CMP095,STU095,Deepak Patel,AST035,Network,Internet connectivity issue,2025-08-20,Open
+CMP096,STU096,Lokesh Naidu,AST047,Network,Internet connectivity issue,2025-05-06,Closed
+CMP097,STU097,Divya Das,AST063,Network,Internet connectivity issue,2025-08-08,Resolved
+CMP098,STU098,Deepak Sharma,AST005,Electrical,Power socket issue,2025-09-14,Closed
+CMP099,STU099,Priya Rao,AST076,Electrical,Power socket issue,2025-06-23,Resolved
+CMP100,STU100,Divya Singh,AST050,Software,Software installation issue,2025-12-02,Closed
